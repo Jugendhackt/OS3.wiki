@@ -2,4 +2,4 @@ Wilkommen im OS3 Wiki!
 
 Hier finden sich allerlei details zu OS3.
 
-Hier findest du eine Anleitung zur Installation.
+[Hier](https://github.com/Jugendhackt/OS3/wiki/Installation) findest du eine Anleitung zur Installation.
