@@ -25,3 +25,5 @@ go build main.go
 ```
 
 **Wenn du windows nutzt kannst du auch die build.bat ausführen. Diese erstellt alles außer der Datenbank und den logindaten.**
+
+## [Hier](https://github.com/Jugendhackt/OS3/wiki/CommunicationWithBackend_de) geht es zur Kommunikation mit dem Backend
